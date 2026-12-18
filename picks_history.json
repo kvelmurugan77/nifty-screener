@@ -1,9 +1,5 @@
 [
  {
-  "date": "2026-08-12",
-  "ticker": "GRASIM.NS"
- },
- {
   "date": "2026-08-13",
   "ticker": "HAL.NS"
  },
@@ -358,5 +354,9 @@
  {
   "date": "2026-12-17",
   "ticker": "LODHA.NS"
+ },
+ {
+  "date": "2026-12-18",
+  "ticker": "KALYANKJIL.NS"
  }
 ]
