@@ -1,9 +1,5 @@
 [
  {
-  "date": "2026-08-17",
-  "ticker": "BHEL.NS"
- },
- {
   "date": "2026-08-18",
   "ticker": "GRASIM.NS"
  },
@@ -358,5 +354,9 @@
  {
   "date": "2026-12-22",
   "ticker": "BEML.NS"
+ },
+ {
+  "date": "2026-12-23",
+  "ticker": "SJVN.NS"
  }
 ]
