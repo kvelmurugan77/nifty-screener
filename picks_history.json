@@ -1,9 +1,5 @@
 [
  {
-  "date": "2026-08-31",
-  "ticker": "JINDALSTEL.NS"
- },
- {
   "date": "2026-09-01",
   "ticker": "AUROPHARMA.NS"
  },
@@ -358,5 +354,9 @@
  {
   "date": "2026-12-30",
   "ticker": "LICHSGFIN.NS"
+ },
+ {
+  "date": "2026-12-31",
+  "ticker": "KEI.NS"
  }
 ]
